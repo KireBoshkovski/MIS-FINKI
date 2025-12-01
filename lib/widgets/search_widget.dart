@@ -33,23 +33,19 @@ class _SearchBarState<T> extends State<SearchBarWidget<T>> {
     return Padding(
         padding: EdgeInsets.all(10),
         child: TextField(
-          controller: _controller,
-          decoration: InputDecoration(
-            hintText: 'Search...',
-            prefixIcon: const Icon(Icons.search),
-            suffixIcon: _isSearching
-                ? const Padding(
-                    padding: EdgeInsets.all(12.0),
-                    child: SizedBox(
-                      width: 16,
-                      height: 16,
-                      child: CircularProgressIndicator(strokeWidth: 2),
-                    ),
-                  )
-                : null,
-            border: const OutlineInputBorder(),
-          ),
-          onChanged: _handleSearch,
-        ));
+            controller: _controller,
+            decoration: InputDecoration(
+                hintText: 'Search...',
+                prefixIcon: const Icon(Icons.search),
+                suffixIcon: _isSearching
+                    ? const Padding(
+                        padding: EdgeInsets.all(12.0),
+                        child: SizedBox(
+                            width: 16,
+                            height: 16,
+                            child: CircularProgressIndicator(strokeWidth: 2)))
+                    : null,
+                border: const OutlineInputBorder()),
+            onChanged: _handleSearch));
   }
 }

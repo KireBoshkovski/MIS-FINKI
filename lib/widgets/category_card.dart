@@ -9,21 +9,12 @@ class CategoryCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Card(
-      margin: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-      child: ListTile(
-        leading: Image.network(
-          category.imageURL,
-          width: 50,
-          height: 50,
-          fit: BoxFit.cover,
-        ),
-        title: Text(category.name),
-        subtitle: Text(
-          category.description,
-          maxLines: 2,
-          overflow: TextOverflow.ellipsis,
-        ),
-      ),
-    );
+        margin: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+        child: ListTile(
+            leading: Image.network(category.imageURL,
+                width: 50, height: 50, fit: BoxFit.cover),
+            title: Text(category.name),
+            subtitle: Text(category.description,
+                maxLines: 2, overflow: TextOverflow.ellipsis)));
   }
 }

@@ -1,7 +1,8 @@
 import 'dart:convert';
-import 'package:http/http.dart' as http;
+
 import 'package:helloworld/models/category.dart';
 import 'package:helloworld/models/meal.dart';
+import 'package:http/http.dart' as http;
 
 import '../models/meal_details.dart';
 
@@ -33,7 +34,7 @@ class Service {
     }
   }
 
-  Future<MealDetails?> loadMealDetailsById(int id) async {
+  Future<MealDetails?> loadMealDetailsById(String id) async {
     final response = await http.get(
         Uri.parse('https://www.themealdb.com/api/json/v1/1/lookup.php?i=$id'));
 

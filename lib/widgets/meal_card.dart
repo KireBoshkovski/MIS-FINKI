@@ -8,26 +8,17 @@ class MealCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      children: [
-        Expanded(
+    return Column(children: [
+      Expanded(
           child: ClipRRect(
-            borderRadius: BorderRadius.circular(8),
-            child: Image.network(
-              meal.imageUrl,
-              width: double.infinity,
-              fit: BoxFit.cover,
-            ),
-          ),
-        ),
-        const SizedBox(height: 4),
-        Text(
-          meal.name,
+              borderRadius: BorderRadius.circular(8),
+              child: Image.network(meal.imageUrl,
+                  width: double.infinity, fit: BoxFit.cover))),
+      const SizedBox(height: 4),
+      Text(meal.name,
           maxLines: 2,
           overflow: TextOverflow.ellipsis,
-          textAlign: TextAlign.center,
-        ),
-      ],
-    );
+          textAlign: TextAlign.center)
+    ]);
   }
 }

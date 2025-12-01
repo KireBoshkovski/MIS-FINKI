@@ -35,7 +35,6 @@ class MealDetails {
   });
 
   factory MealDetails.fromJson(Map<String, dynamic> json) {
-    // Parse ingredients & measures 1–20
     List<String> ingredientsList = [];
     List<String> measuresList = [];
 
